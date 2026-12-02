@@ -7,7 +7,7 @@
 
 I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
-I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, where I published work on medical imaging and efficient network design. That path is why I care about the whole pipeline in the terminal above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
+I have worked with AI since my undergraduate studies, starting with machine learning for signal and image classification and continuing through master's research in medical image analysis and efficient network design. My embedded engineering background (C/C++, Verilog, FPGA, DSP) adds the hardware side, so I work across the whole pipeline in the terminal above: a model is finished when it meets its accuracy, latency and memory budget on the target device.
 
 > Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
@@ -78,7 +78,7 @@ Custom Ultralytics YOLOv8 models do not convert with the stock Hailo Model Zoo s
 2. Calibration with fused NMS post-processing
 3. Compilation to `.hef`
 
-A conversion guide; benchmarks are not included yet.
+A step-by-step conversion guide with ready-to-use scripts.
 
 `ONNX` `Hailo DFC` `YOLOv8`
 
@@ -102,7 +102,7 @@ Model definition for my *IEEE Access* paper; results are reported in the paper. 
 
 An educational implementation of tokenization, self-attention, transformer blocks and a small GPT in PyTorch, written as notebooks while studying Sebastian Raschka's *Build a Large Language Model (From Scratch)*.
 
-Study material rather than a trained model.
+Notebooks that build each component step by step.
 
 `PyTorch` `Transformers` `Notebooks`
 
@@ -134,7 +134,7 @@ Published work in medical imaging, signal classification and efficient network d
 ## `~/exploring`
 
 ```yaml
-# study and experiments, not completed work
+# current study and experiments
 now:  structured neural network pruning
 next:
   - ROS 2 and AI pipeline integration
