@@ -141,3 +141,5 @@ Published work in image classification, signal classification and efficient netw
   <a href="https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ">Google Scholar</a> ·
   <a href="https://github.com/AbdulRehman0004?tab=repositories">All repositories</a>
 </p>
+
+<img src="assets/footer.svg" width="100%" alt="End of profile">

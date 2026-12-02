@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" role="img" aria-label="Blue gradient wave closing the page, with a terminal prompt running exit.">
+<defs><linearGradient id="bg" x1="1" y1="1" x2="0" y2="0.4"><stop offset="0" stop-color="#0D1117"/><stop offset="0.5" stop-color="#1F6FEB"/><stop offset="1" stop-color="#2EC5FF"/></linearGradient><filter id="sh" x="-10%" y="-30%" width="120%" height="180%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.45"/></filter></defs>
+<style>.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+<path d="M0,150H960V17C800,-13 640,47 480,22C320,-3 160,52 0,22Z" fill="url(#bg)" opacity="0.45"/>
+<path d="M0,150H960V39C800,9 640,69 480,44C320,19 160,74 0,44Z" fill="url(#bg)"/>
+<g filter="url(#sh)">
+<rect x="330.5" y="78.5" width="299" height="42" rx="10" fill="#0d1117" stroke="#30363d"/>
+<text x="480" y="105" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14.5"><tspan fill="#3fb950">abdul@research</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">exit </tspan><tspan class="cur" fill="#e6edf3">▋</tspan></text>
+</g>
+</svg>
