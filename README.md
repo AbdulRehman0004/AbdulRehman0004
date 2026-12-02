@@ -9,6 +9,13 @@
   <a href="https://www.researchgate.net/profile/Abdul-Rehman-79/research"><img src="https://img.shields.io/badge/ResearchGate-0b5cad?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
+  <img src="assets/highlights-light.svg" width="100%" alt="5 peer-reviewed publications. 2 first-author papers. 2.7 times smaller model after INT8 quantization. Edge deployment on Jetson and Hailo-8.">
+</picture>
+
+<br>
+
 I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
 I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, which led to five peer-reviewed publications. That path is why I care about the whole chain in the banner above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
@@ -161,3 +168,8 @@ Study and experiment topics, not completed work. I publish experiments here once
   <a href="https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ">Google Scholar</a> ·
   <a href="https://github.com/AbdulRehman0004?tab=repositories">All repositories</a>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" width="100%" alt="Architecture, compression, runtime, hardware">
+</picture>

@@ -18,7 +18,7 @@
       <rect x="720" y="178" width="192" height="50" rx="9" fill="#58a6ff" stroke="#58a6ff"/><text x="816.0" y="209" fill="#0d1117">Hardware</text>
     </g>
     <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" text-anchor="middle" fill="#9198a1">
-      <text x="144.0" y="254">CNN · ViT</text>
+      <text x="144.0" y="254">CNN · ViT · LLM</text>
       <text x="368.0" y="254">INT8 quantization</text>
       <text x="592.0" y="254">ONNX · TensorRT</text>
       <text x="816.0" y="254">Jetson · Hailo-8</text>
