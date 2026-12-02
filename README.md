@@ -53,7 +53,7 @@ Transformer and GPT fundamentals · RAG · tool-calling agents · MCP servers ·
 <tr>
 <td width="50%" valign="top">
 
-### [Compact CNN with INT8 quantization](https://github.com/AbdulRehman0004/assignment_work)
+### [Compact CNN with INT8 quantization](https://github.com/AbdulRehman0004/compact-cnn-int8-quantization)
 
 A CIFAR-10 classifier designed to fit under 500 KB: a depthwise-separable CNN with 110,290 parameters, exported to ONNX and quantized with ONNX Runtime.
 
@@ -128,20 +128,6 @@ Published work in medical imaging, signal classification and efficient network d
 
 </details>
 
-## `~/exploring`
-
-```yaml
-# current study and experiments
-now:  structured neural network pruning
-next:
-  - ROS 2 and AI pipeline integration
-  - deployment optimization (ONNX, TensorRT, Hailo-8)
-  - LLM and VLM inference
-  - GPU computing with CUDA
-```
-
-Experiments are published here once they are reproducible.
-
 ## `~/applied-ai`
 
 | Project | What it is |
@@ -150,15 +136,8 @@ Experiments are published here once they are reproducible.
 | [AI-Applications](https://github.com/AbdulRehman0004/AI-Applications) | Prototypes of a LangGraph tool-calling assistant and a LlamaIndex + ChromaDB RAG app |
 | [agency-os-n8n](https://github.com/AbdulRehman0004/agency-os-n8n) | A reference design of nine n8n workflows with validation, retry and human-approval conventions |
 
-## `~/writing`
-
-- [Converting a custom YOLOv8 model for Hailo-8](https://github.com/AbdulRehman0004/Efficient-AI-Deployment/blob/main/cookbooks/hailo-yolov8-custom-conversion/tutorial.md)
-- [Build Your GPT notebooks](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT)
-
 <p align="center">
   <a href="https://www.linkedin.com/in/abdul-rehman-204ba41ab/">LinkedIn</a> ·
   <a href="https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ">Google Scholar</a> ·
   <a href="https://github.com/AbdulRehman0004?tab=repositories">All repositories</a>
 </p>
-
-<img src="assets/footer.svg" width="100%" alt="End of profile">

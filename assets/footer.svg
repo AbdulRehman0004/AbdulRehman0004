@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 120" width="960" height="120" role="img" aria-label="End of profile">
-<defs><linearGradient id="bg" x1="1" y1="0" x2="0" y2="0.6"><stop offset="0" stop-color="#0D1117"/><stop offset="0.5" stop-color="#1F6FEB"/><stop offset="1" stop-color="#2EC5FF"/></linearGradient></defs>
-<path d="M0,120H960V50C800,-10 640,70 480,35C320,0 160,60 0,25Z" fill="url(#bg)" opacity="0.45"/>
-<path d="M0,120H960V72C800,12 640,92 480,57C320,22 160,82 0,47Z" fill="url(#bg)"/>
-<text x="480" y="98" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ffffff" fill-opacity="0.92">abdul@research:~$ exit   # thanks for reading</text>
-</svg>
