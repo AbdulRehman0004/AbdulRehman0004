@@ -10,62 +10,31 @@ I have worked with AI since my undergraduate studies, starting with machine lear
 
 ## Expertise
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Computer vision** — object detection · semantic segmentation · depth estimation · image classification · CNN and vision-transformer architectures · self-supervised learning · PyTorch
 
-**Deep Learning & Computer Vision**
+**Optimization** — post-training INT8 quantization (static, dynamic, QDQ per-channel) · compact architecture design · ONNX export
 
-Object detection · semantic segmentation · depth estimation · CNN and vision transformer architectures · self-supervised learning · image classification
+**Deployment** — ONNX Runtime · TensorRT · Hailo Dataflow Compiler (`.hef`) · NVIDIA Jetson · Hailo-8 · ROS 2 perception integration
 
-</td>
-<td width="50%" valign="top">
+**Embedded & languages** — Python · C/C++ · MATLAB · FPGA and Verilog · digital signal processing
 
-**Model Optimization & Deployment**
-
-ONNX export · TensorRT · Hailo-8 Dataflow Compiler (`.hef`) · post-training INT8 quantization · compact architecture design
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**AI Systems & Embedded Engineering**
-
-NVIDIA Jetson · ROS 2 perception integration · C/C++ · FPGA and Verilog · digital signal processing
-
-</td>
-<td width="50%" valign="top">
-
-**Applied LLMs & Intelligent Systems**
-
-Transformer and GPT fundamentals · RAG · tool-calling agents · MCP servers · structured outputs · rule-based evaluation
-
-</td>
-</tr>
-</table>
-
-`Python` `PyTorch` `C/C++` `ONNX Runtime` `TensorRT` `Hailo DFC` `ROS 2` `MATLAB` `Verilog`
+**Applied LLMs** — RAG · tool-calling agents · MCP servers · structured outputs · rule-based evaluation in CI · transformer internals (GPT from scratch)
 
 ## Featured work
-
-<table>
-<tr>
-<td width="50%" valign="top">
 
 ### [Compact CNN with INT8 quantization](https://github.com/AbdulRehman0004/compact-cnn-int8-quantization)
 
 A CIFAR-10 classifier designed to fit under 500 KB: a depthwise-separable CNN with 110,290 parameters, exported to ONNX and quantized with ONNX Runtime.
 
-| | FP32 | INT8 static |
+| | FP32 (ONNX) | INT8 static |
 |---|---|---|
-| ONNX size | 431 KB | **157 KB** |
-| Accuracy (reported) | 89.23% | 89.15% |
+| Model size | 431 KB | **157 KB** |
+| Test accuracy | 89.23% | 89.15% |
+| Inference time (batch of 128, CPU) | 26.0 ms | **15.9 ms** |
+
+<sub>Inference time measured with ONNX Runtime on an Apple M2 CPU.</sub>
 
 `PyTorch` `ONNX Runtime` `QDQ per-channel`
-
-</td>
-<td width="50%" valign="top">
 
 ### [Custom YOLOv8 to Hailo-8](https://github.com/AbdulRehman0004/Efficient-AI-Deployment)
 
@@ -77,23 +46,29 @@ Custom Ultralytics YOLOv8 models do not convert with the stock Hailo Model Zoo s
 
 A step-by-step conversion guide with ready-to-use scripts.
 
-`ONNX` `Hailo DFC` `YOLOv8`
+<!--
+On-device results. Fill in your own measurements, then delete this comment's
+first and last lines so the table shows on the page. Use "–" where a metric
+does not apply.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| | FP32 (ONNX) | INT8 on Hailo-8 (`.hef`) |
+|---|---|---|
+| mAP@0.5:0.95 |  |  |
+| Throughput (FPS) |  |  |
+| Model size |  |  |
+
+<sub>Model, dataset and test setup: </sub>
+-->
+
+`ONNX` `Hailo DFC` `YOLOv8`
 
 ### [ResGLPyramid and research code](https://github.com/AbdulRehman0004/AI-Research)
 
-A hybrid CNN-transformer network for image classification, combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
+A hybrid CNN-transformer network for PET image classification, combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
 
-Model definition for my *IEEE Access* paper; results are reported in the paper. The repository also holds summaries of my other publications.
+Model definition for my 2024 *IEEE Access* paper on early diagnosis of Alzheimer's disease from 18F-FDG PET; results are reported in the [paper](https://doi.org/10.1109/ACCESS.2024.3418508). The repository also holds summaries of my other publications.
 
 `PyTorch` `Image classification` `Hybrid CNN-ViT`
-
-</td>
-<td width="50%" valign="top">
 
 ### [Build Your GPT](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT)
 
@@ -103,25 +78,23 @@ Notebooks that build each component step by step.
 
 `PyTorch` `Transformers` `Notebooks`
 
-</td>
-</tr>
-</table>
-
 ## Publications
 
-Published work in image classification, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
+Published work in image classification, depth estimation, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
 | Year | Paper | Venue |
 |---|---|---|
+| 2026 | [Variational Depth Estimation for Endoscopic Images: A Lightweight Unsupervised Learning Approach](https://doi.org/10.1109/ACCESS.2025.3650345) | IEEE Access |
 | 2024 | [Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation](https://doi.org/10.1109/ACCESS.2024.3418508) | IEEE Access |
 | 2022 | [Computer-aided diagnosis of COVID-19 disease from chest X-ray images integrating deep feature extraction](https://doi.org/10.1111/exsy.12919) | Expert Systems |
 
 <details>
-<summary>Conference papers (3)</summary>
+<summary>Conference papers (4)</summary>
 <br>
 
 | Year | Paper | Venue |
 |---|---|---|
+| 2021 | [Transfer learning-based method for detection of COVID-19 using X-Ray Images](https://doi.org/10.1109/ICRAI54018.2021.9651463) | ICRAI |
 | 2021 | [Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features](https://doi.org/10.1109/ICAI52203.2021.9445237) | ICAI |
 | 2021 | [Automatic Classification of Modulation Schemes under Blind Scenario](https://doi.org/10.1109/ICAI52203.2021.9445234) | ICAI |
 | 2020 | [Classification of Coronary Artery Diseases using Electrocardiogram Signals](https://doi.org/10.1109/ICETST49965.2020.9080694) | ICETST |
