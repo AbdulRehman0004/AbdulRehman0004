@@ -1,197 +1,76 @@
-<!-- ╔══════════════════════════════ HEADER BANNER ══════════════════════════════╗ -->
-<div align="center">
+# Abdul Rehman
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:2EC5FF&height=200&section=header&text=Abdul%20Rehman&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=AI%20Agents%20%C2%B7%20LLM%20Automation%20%C2%B7%20Edge%20AI%20%C2%B7%20Computer%20Vision&descSize=18&descAlignY=60&descColor=C9D1D9&animation=fadeIn" alt="Abdul Rehman — AI Agents · LLM Automation · Edge AI · Computer Vision"/>
+**AI Engineer — Efficient Deep Learning, Computer Vision & AI Systems**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=900&color=2EC5FF&center=true&vCenter=true&width=680&height=42&lines=I+build+AI+agents+and+automations+that+run+in+production;Structured+outputs+%C2%B7+evals+%C2%B7+fallbacks+%C2%B7+human+approval;Research+%E2%86%92+Production+%E2%86%92+the+Edge" alt="Typing SVG"/>
+AI Engineer at AidAll Inc., South Korea · [LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
 
-<br/>
+I work on computer vision models and on getting them to run on real hardware. At AidAll that means detection, segmentation and depth estimation models, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson. Before that I was an embedded design engineer (C/C++, Verilog, FPGA, DSP), and my master's research in medical image analysis led to peer-reviewed publications.
 
-### 🎓 AI Engineer @ AidAll Inc. · South Korea
+My interest is the boundary between a network's architecture and the hardware and software it runs on: how design, compression and runtime choices affect accuracy, latency and memory.
 
-[![Google Scholar](https://img.shields.io/badge/Scholar-92_Citations-1F6FEB?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-rehman-204ba41ab/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulRehman0004)
-[![Profile Views](https://komarev.com/ghpvc/?username=AbdulRehman0004&label=Profile%20Views&color=1F6FEB&style=for-the-badge)](https://github.com/AbdulRehman0004)
+Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
-</div>
+## Core technical expertise
 
-<!-- ╠══════════════════════════════ ABOUT ══════════════════════════════╣ -->
+| Area | Experience |
+|---|---|
+| Deep Learning & Computer Vision | Object detection, semantic segmentation, depth estimation, CNN and vision transformer architectures, self-supervised learning, medical image classification |
+| Model Optimization & Deployment | ONNX export, TensorRT, Hailo-8 (Dataflow Compiler), post-training INT8 quantization, compact architecture design |
+| AI Systems & Embedded Engineering | NVIDIA Jetson, ROS 2 perception integration, C/C++, FPGA and Verilog, digital signal processing |
+| Applied LLMs & Intelligent Systems | Transformer and GPT fundamentals, RAG, tool-calling agents, MCP servers, structured outputs, rule-based evaluation |
 
-## 🚀 What I Do
+Languages: Python, C/C++, MATLAB, Verilog.
 
-I build AI systems that **ship** — agents and LLM automations with the guardrails a business can actually run on (schema-validated outputs, retries and fallbacks, eval harnesses, human approval gates), and models compiled down to hardware. Four areas:
+## Featured work
 
-<div align="center">
+### [Compact CNN with INT8 quantization](https://github.com/AbdulRehman0004/assignment_work)
+**Problem.** Fit a CIFAR-10 classifier under 500 KB and compare runtimes and precisions.
+**Approach.** A depthwise-separable CNN with 110,290 parameters, trained in PyTorch, exported to ONNX, then quantized with ONNX Runtime (static QDQ per-channel, and dynamic).
+**Result.** ONNX model size 431 KB in FP32 and 157 KB in static INT8. Reported accuracy 89.23% (FP32) and 89.15% (INT8 static). Latency and method details are in the repository.
 
-<table align="center">
-<tr>
-<td width="25%" align="center">🤖<br/><b>AI Agents</b><br/><sub>LangGraph · MCP · RAG · tool use</sub></td>
-<td width="25%" align="center">⚙️<br/><b>LLM Automation</b><br/><sub>n8n · structured outputs · evals</sub></td>
-<td width="25%" align="center">⚡<br/><b>Edge AI</b><br/><sub>Hailo-8 · ONNX · INT8</sub></td>
-<td width="25%" align="center">👁️<br/><b>Computer Vision</b><br/><sub>ViT · Medical · Detection</sub></td>
-</tr>
-</table>
+### [Custom YOLOv8 to Hailo-8](https://github.com/AbdulRehman0004/Efficient-AI-Deployment)
+**Problem.** Custom Ultralytics YOLOv8 models do not convert with the stock Hailo Model Zoo settings.
+**Approach.** Scripts and a written guide for the three Dataflow Compiler stages: ONNX parsing with explicit detection-head end nodes, calibration with fused NMS, and `.hef` compilation.
+**Status.** A conversion guide. Accuracy and throughput benchmarks are not included yet.
 
-</div>
+### [ResGLPyramid and research code](https://github.com/AbdulRehman0004/AI-Research)
+**Problem.** Early Alzheimer's disease diagnosis from 18F-FDG PET images.
+**Approach.** A hybrid CNN-transformer network combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
+**Evidence.** Model definition for the first-author IEEE Access paper below; results are reported in the paper. The repository also holds summaries and partial code for my other publications.
 
-> *Most demos die at the prompt. I care about the part after the prompt — the schema, the retry, the eval, the approval gate, the run log, the thing that actually runs in front of a user.*
+### [Build Your GPT](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT)
+An educational implementation of tokenization, self-attention, transformer blocks and a small GPT in PyTorch, written as notebooks while studying Sebastian Raschka's *Build a Large Language Model (From Scratch)*.
 
-<!-- ╠══════════════════════════════ FEATURED WORK ══════════════════════════════╣ -->
+## Research and publications
 
-## 🔥 Featured Work
+Peer-reviewed work in medical imaging, signal classification and efficient network design. Current citation data is on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- A. Rehman, M.-K. Yi, A. Majeed, S. O. Hwang. "Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation." *IEEE Access*, 2024. [doi:10.1109/ACCESS.2024.3418508](https://doi.org/10.1109/ACCESS.2024.3418508)
+- S. Aziz, M. U. Khan, A. Rehman, Z. Tariq, K. Iqtidar. "Computer-aided diagnosis of COVID-19 disease from chest X-ray images integrating deep feature extraction." *Expert Systems*, 2022. [doi:10.1111/exsy.12919](https://doi.org/10.1111/exsy.12919)
+- A. Rehman, Z. Tariq, S. Memon, A. Zaib, M. U. Khan, S. Aziz. "Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features." *ICAI 2021*. [doi:10.1109/ICAI52203.2021.9445237](https://doi.org/10.1109/ICAI52203.2021.9445237)
+- Z. Tariq, A. Rehman, T. Aslam, M. U. Khan, S. Aziz, S. Z. H. Naqvi. "Automatic Classification of Modulation Schemes under Blind Scenario." *ICAI 2021*. [doi:10.1109/ICAI52203.2021.9445234](https://doi.org/10.1109/ICAI52203.2021.9445234)
+- M. U. Khan, S. Aziz, S. Z. H. Naqvi, A. Rehman. "Classification of Coronary Artery Diseases using Electrocardiogram Signals." *ICETST 2020*. [doi:10.1109/ICETST49965.2020.9080694](https://doi.org/10.1109/ICETST49965.2020.9080694)
 
-### ⚙️ [Shopify Product Content Engine](https://github.com/AbdulRehman0004/shopify-ai-content-engine)
-An n8n pipeline that turns a bare product into a review-ready marketing kit (SEO, product page, blog, Google + Meta ads, social, email, hero image). **Structured Outputs**, idempotency gate, dry-run, per-product dead-letter, human approval — plus an **eval harness** (length caps, banned words, invented-fact detection, LLM judge) that gates CI and an **MCP server** so any agent can validate drafts and trigger runs.
+## Currently exploring
 
-`n8n` · `OpenAI` · `MCP` · `Evals` · `Python`
+These are study and experiment topics, not completed work.
 
-</td>
-<td width="50%" valign="top">
+- **Now:** structured neural network pruning.
+- **Next:** ROS 2 and AI pipeline integration, deployment optimization with ONNX, TensorRT and Hailo-8, LLM and VLM inference, GPU computing with CUDA.
 
-### 🏢 [Agency OS — n8n automation system](https://github.com/AbdulRehman0004/agency-os-n8n)
-Nine guard-railed workflows running a marketing agency over **Asana, Slack, Google Workspace, Airtable, HubSpot**: onboarding, status digests, creative review with Slack buttons, email triage, weekly reporting, bottleneck detection, meeting → tasks. Every AI call is schema-validated with one retry and a deterministic fallback; AI drafts, humans approve; CI enforces the conventions.
+I will publish experiments here when they are reproducible.
 
-`n8n` · `gpt-4o` · `Airtable` · `Slack` · `HubSpot`
+## Applied AI and intelligent systems
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+- [shopify-ai-content-engine](https://github.com/AbdulRehman0004/shopify-ai-content-engine): an n8n content pipeline using strict JSON-schema outputs, with a Python evaluation harness that runs in CI and an MCP server.
+- [AI-Applications](https://github.com/AbdulRehman0004/AI-Applications): prototypes of a LangGraph tool-calling assistant and a LlamaIndex + ChromaDB RAG app.
+- [agency-os-n8n](https://github.com/AbdulRehman0004/agency-os-n8n): a reference design of nine n8n workflows with validation, retry and human-approval conventions.
 
-### 🤖 [RAG & Intelligent Agents](https://github.com/AbdulRehman0004/AI-Applications)
-A **LangGraph** ReAct agent with multi-modal tools (documents, spreadsheets, audio, web, sandboxed code) and a **LlamaIndex + ChromaDB** RAG app, both with Streamlit UIs and Docker. Retrieval → reasoning → action, packaged to run.
+## Technical writing
 
-`LangGraph` · `RAG` · `ChromaDB` · `Docker`
+- [Converting a custom YOLOv8 model for Hailo-8](https://github.com/AbdulRehman0004/Efficient-AI-Deployment/blob/main/cookbooks/hailo-yolov8-custom-conversion/tutorial.md)
+- [Build Your GPT notebooks](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT)
 
-</td>
-<td width="50%" valign="top">
+## Links
 
-### ⚡ [Edge AI — Hailo YOLOv8 → `.hef`](https://github.com/AbdulRehman0004/Efficient-AI-Deployment)
-A reproducible cookbook that compiles a **custom Ultralytics YOLOv8** model into a deployable **Hailo-8** pipeline — ONNX parsing, calibration + fused NMS, and `.hef` compilation. Solves the gap the Hailo Model Zoo leaves open for custom detection heads.
-
-`ONNX` · `Hailo DFC` · `INT8` · `NMS`
-
-</td>
-</tr>
-</table>
-
-<sub>Also: [Computer Vision & Medical AI research](https://github.com/AbdulRehman0004/AI-Research) backed by peer-reviewed publications · [GPT built from scratch](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT).</sub>
-
-<!-- ╠══════════════════════════════ CURRENTLY BUILDING ══════════════════════════════╣ -->
-
-## 🎯 Currently Building
-
-```yaml
-Project:   edge-llm-bench  —  small-LLM inference benchmark suite for the edge
-Devices:   Raspberry Pi 5 (ARM CPU)  ·  Jetson Orin Nano (GPU)  ·  x86 (baseline)
-Runtimes:  llama.cpp  ·  TensorRT Edge-LLM (Jetson)  ·  a C++/CMake harness on llama.h
-Metrics:   decode tok/s  ·  joules per token  ·  perf/watt  ·  WikiText-2 perplexity
-Method:    predict from memory-bandwidth ceiling → measure → explain the gap
-Goal:      a rigorous, reproducible answer to "which small LLM, on which edge device, at what energy cost?"
-Status:    In active development 🚧  ·  building depth over breadth
-```
-
-<div align="center">
-<sub>🔬 Research-grade methodology (power logging, variance, quant-vs-quality Pareto) meets production engineering (Docker, CI, JSON-schema results, C++ inference layer).</sub>
-</div>
-
-<!-- ╠══════════════════════════════ TECH STACK ══════════════════════════════╣ -->
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Core**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-**LLM & Agents**<br/>
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-**Edge & Deploy**<br/>
-![Hailo-8](https://img.shields.io/badge/Hailo--8-00A9E0?style=flat-square)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-</div>
-
-<!-- ╠══════════════════════════════ GITHUB ACTIVITY ══════════════════════════════╣ -->
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=AbdulRehman0004&theme=tokyonight&hide_border=true&background=0D1117&ring=2EC5FF&fire=2EC5FF&currStreakLabel=2EC5FF&sideLabels=C9D1D9&dates=8B949E" alt="GitHub Streak"/>
-
-</div>
-
-<!--
-  NOTE: github-readme-stats (stats + top-langs cards) is intentionally omitted.
-  The public instance (github-readme-stats.vercel.app) is currently paused by
-  its owner (503 DEPLOYMENT_PAUSED) — a known recurring 2025-2026 outage — so
-  those cards would render as broken images. To add them back reliably, self-host
-  your own instance on Vercel and swap the URL host. See:
-  https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own-vercel-instance
--->
-
-<div align="center">
-
-[![Top Repos](https://img.shields.io/badge/Explore-My_Repositories-1F6FEB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulRehman0004?tab=repositories)
-
-</div>
-
-<!-- ╠══════════════════════════════ RESEARCH ══════════════════════════════╣ -->
-
-## 📚 Research
-
-<div align="center">
-
-[![Citations](https://img.shields.io/badge/Google_Scholar-92_Citations-1F6FEB?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
-
-**Deep Learning · Computer Vision · Medical AI · NLP**
-[**View publications →**](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
-
-</div>
-
-<!-- ╠══════════════════════════════ CONNECT ══════════════════════════════╣ -->
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-rehman-204ba41ab/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-1F6FEB?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ)
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbdulRehman0004)
-
-</div>
-
-<!-- ╠══════════════════════════════ SIGNATURE ══════════════════════════════╣ -->
-
-<br/>
-
-<div align="center">
-
-<!-- AR monogram signature -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:2EC5FF&height=52&width=120&text=AR&fontColor=FFFFFF&fontSize=30&fontAlignY=52" alt="AR"/>
-
-*“From prompt to production — the part after the demo is the part that matters.”*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2EC5FF,50:1F6FEB,100:0D1117&height=100&section=footer" alt="footer"/>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/abdul-rehman-204ba41ab/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Abdul-Rehman-79/research) · [Repositories](https://github.com/AbdulRehman0004?tab=repositories)
