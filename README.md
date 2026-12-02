@@ -1,10 +1,10 @@
-<img src="assets/header.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI Engineer and Researcher at AidAll Inc., South Korea. Focus: efficient deep learning, computer vision and deployment. Pipeline: architecture, compression, runtime, hardware.">
+<img src="assets/header.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI/ML Engineer at AidAll Inc., South Korea. Focus: computer vision, inference optimization and AI systems. Pipeline: architecture, compression, runtime, hardware.">
 
 ## About
 
-I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
+I'm an AI/ML Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
-I have worked with AI since my undergraduate studies, starting with machine learning for signal and image classification and continuing through master's research in medical image analysis and efficient network design. My embedded engineering background (C/C++, Verilog, FPGA, DSP) adds the hardware side, so I work across the whole pipeline in the terminal above: a model is finished when it meets its accuracy, latency and memory budget on the target device.
+I have worked with AI since my undergraduate studies, starting with machine learning for signal and image classification and continuing through master's research in deep learning for image analysis and efficient network design. My embedded engineering background (C/C++, Verilog, FPGA, DSP) adds the hardware side, so I work across the whole pipeline in the terminal above: a model is finished when it meets its accuracy, latency and memory budget on the target device.
 
 > Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
@@ -16,7 +16,7 @@ I have worked with AI since my undergraduate studies, starting with machine lear
 
 **Deep Learning & Computer Vision**
 
-Object detection · semantic segmentation · depth estimation · CNN and vision transformer architectures · self-supervised learning · medical image classification
+Object detection · semantic segmentation · depth estimation · CNN and vision transformer architectures · self-supervised learning · image classification
 
 </td>
 <td width="50%" valign="top">
@@ -86,11 +86,11 @@ A step-by-step conversion guide with ready-to-use scripts.
 
 ### [ResGLPyramid and research code](https://github.com/AbdulRehman0004/AI-Research)
 
-Early Alzheimer's disease diagnosis from 18F-FDG PET. A hybrid CNN-transformer network combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
+A hybrid CNN-transformer network for image classification, combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
 
 Model definition for my *IEEE Access* paper; results are reported in the paper. The repository also holds summaries of my other publications.
 
-`PyTorch` `Medical imaging` `Hybrid CNN-ViT`
+`PyTorch` `Image classification` `Hybrid CNN-ViT`
 
 </td>
 <td width="50%" valign="top">
@@ -109,7 +109,7 @@ Notebooks that build each component step by step.
 
 ## Publications
 
-Published work in medical imaging, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
+Published work in image classification, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
 | Year | Paper | Venue |
 |---|---|---|
