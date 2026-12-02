@@ -1,32 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="Abdul Rehman. AI Engineer: efficient deep learning, computer vision and AI systems. From architecture through compression and runtime to hardware.">
-  <defs>
-    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#2a3441"/></pattern>
-    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0d1117" stop-opacity="1"/><stop offset="0.55" stop-color="#0d1117" stop-opacity="0.2"/><stop offset="1" stop-color="#0d1117" stop-opacity="0"/></linearGradient>
-  </defs>
-  <rect width="960" height="300" rx="14" fill="#0d1117"/>
-  <rect width="960" height="300" rx="14" fill="url(#g)"/>
-  <rect width="960" height="300" rx="14" fill="url(#fade)"/>
-  <rect x="0.5" y="0.5" width="959" height="299" rx="14" fill="none" stroke="#30363d"/>
-  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
-    <text x="48" y="92" font-size="50" font-weight="700" fill="#f0f6fc" letter-spacing="-1">Abdul Rehman</text>
-    <text x="48" y="130" font-size="21" font-weight="600" fill="#58a6ff">AI Engineer</text>
-    <text x="166" y="130" font-size="21" fill="#9198a1">Efficient Deep Learning · Computer Vision · AI Systems</text>
-    <g font-size="17" font-weight="600" text-anchor="middle">
-      <rect x="48" y="178" width="192" height="50" rx="9" fill="#161b22" stroke="#30363d"/><text x="144.0" y="209" fill="#f0f6fc">Architecture</text>
-      <rect x="272" y="178" width="192" height="50" rx="9" fill="#161b22" stroke="#30363d"/><text x="368.0" y="209" fill="#f0f6fc">Compression</text>
-      <rect x="496" y="178" width="192" height="50" rx="9" fill="#161b22" stroke="#30363d"/><text x="592.0" y="209" fill="#f0f6fc">Runtime</text>
-      <rect x="720" y="178" width="192" height="50" rx="9" fill="#58a6ff" stroke="#58a6ff"/><text x="816.0" y="209" fill="#0d1117">Hardware</text>
-    </g>
-    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" text-anchor="middle" fill="#9198a1">
-      <text x="144.0" y="254">CNN · ViT · LLM</text>
-      <text x="368.0" y="254">INT8 quantization</text>
-      <text x="592.0" y="254">ONNX · TensorRT</text>
-      <text x="816.0" y="254">Jetson · Hailo-8</text>
-    </g>
-  </g>
-  <g stroke="#58a6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M246 203H266M260 197l6 6l-6 6"/>
-    <path d="M470 203H490M484 197l6 6l-6 6"/>
-    <path d="M694 203H714M708 197l6 6l-6 6"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 478" width="960" height="478" role="img" aria-label="Terminal window. whoami: Abdul Rehman, AI Engineer and Researcher, AidAll Inc., South Korea. Focus: efficient deep learning, computer vision, medical imaging; deployment with ONNX, TensorRT, Hailo-8, Jetson and ROS 2; exploring structured pruning. Pipeline: architecture, compression, runtime, hardware.">
+<style>.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cur{animation:none}}</style>
+<rect x=".5" y=".5" width="959" height="477" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 40V12.5a12 12 0 0 1 12-12h935a12 12 0 0 1 12 12V40z" fill="#161b22" stroke="#30363d"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+<g font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5">
+<text x="480" y="25" text-anchor="middle" font-size="13" fill="#8b949e">abdul@research: ~</text>
+<text x="36" y="84"><tspan fill="#3fb950">abdul@research</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">whoami</tspan></text>
+<text x="36" y="132" font-size="38" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Abdul Rehman</text>
+<text x="36" y="162"><tspan fill="#ffa657">AI Engineer &amp; Researcher</tspan><tspan fill="#8b949e">  ·  AidAll Inc.  ·  South Korea</tspan></text>
+<text x="36" y="206"><tspan fill="#3fb950">abdul@research</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat focus.yaml</tspan></text>
+<text x="36" y="234"><tspan fill="#d2a8ff">research:</tspan></text><text x="154" y="234" fill="#e6edf3">efficient deep learning · computer vision · medical imaging</text>
+<text x="36" y="260"><tspan fill="#d2a8ff">deploy:</tspan></text><text x="154" y="260" fill="#e6edf3">ONNX · TensorRT · Hailo-8 · Jetson · ROS 2</text>
+<text x="36" y="286"><tspan fill="#d2a8ff">exploring:</tspan></text><text x="154" y="286" fill="#e6edf3">structured neural network pruning</text>
+<text x="36" y="330"><tspan fill="#3fb950">abdul@research</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./pipeline --show</tspan></text>
+<rect x="36" y="352" width="196" height="58" rx="8" fill="#161b22" stroke="#30363d"/><text x="134.0" y="377" text-anchor="middle" font-weight="700" fill="#e6edf3">architecture</text><text x="134.0" y="397" text-anchor="middle" font-size="12.5" fill="#8b949e">CNN · ViT · LLM</text>
+<path d="M239 381H259M253 375l6 6l-6 6" stroke="#58a6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="266" y="352" width="196" height="58" rx="8" fill="#161b22" stroke="#30363d"/><text x="364.0" y="377" text-anchor="middle" font-weight="700" fill="#e6edf3">compression</text><text x="364.0" y="397" text-anchor="middle" font-size="12.5" fill="#8b949e">INT8 quantization</text>
+<path d="M469 381H489M483 375l6 6l-6 6" stroke="#58a6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="352" width="196" height="58" rx="8" fill="#161b22" stroke="#30363d"/><text x="594.0" y="377" text-anchor="middle" font-weight="700" fill="#e6edf3">runtime</text><text x="594.0" y="397" text-anchor="middle" font-size="12.5" fill="#8b949e">ONNX · TensorRT</text>
+<path d="M699 381H719M713 375l6 6l-6 6" stroke="#58a6ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="726" y="352" width="196" height="58" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="824.0" y="377" text-anchor="middle" font-weight="700" fill="#58a6ff">hardware</text><text x="824.0" y="397" text-anchor="middle" font-size="12.5" fill="#8b949e">Jetson · Hailo-8</text>
+<text x="36" y="448"><tspan fill="#3fb950">abdul@research</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#79c0ff">~</tspan><tspan fill="#8b949e">$</tspan></text>
+<rect class="cur" x="214" y="433" width="10" height="19" fill="#e6edf3"/>
+</g></svg>

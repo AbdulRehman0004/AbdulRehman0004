@@ -1,15 +1,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Abdul Rehman. AI Engineer: efficient deep learning, computer vision and AI systems. Architecture, compression, runtime, hardware.">
+  <img src="assets/header-light.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI Engineer and Researcher at AidAll Inc., South Korea. Focus: efficient deep learning, computer vision and deployment. Pipeline: architecture, compression, runtime, hardware.">
 </picture>
+
+## `~/about`
 
 I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
-I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, where I published work on medical imaging and efficient network design. That path is why I care about the whole chain in the banner above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
+I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, where I published work on medical imaging and efficient network design. That path is why I care about the whole pipeline in the terminal above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
 
 > Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
-## What I work with
+## `~/expertise`
 
 <table>
 <tr>
@@ -48,7 +50,7 @@ Transformer and GPT fundamentals · RAG · tool-calling agents · MCP servers ·
 
 `Python` `PyTorch` `C/C++` `ONNX Runtime` `TensorRT` `Hailo DFC` `ROS 2` `MATLAB` `Verilog`
 
-## Featured work
+## `~/featured-work`
 
 <table>
 <tr>
@@ -108,7 +110,7 @@ Study material rather than a trained model.
 </tr>
 </table>
 
-## Research and publications
+## `~/publications`
 
 Published work in medical imaging, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
@@ -129,15 +131,21 @@ Published work in medical imaging, signal classification and efficient network d
 
 </details>
 
-## Currently exploring
+## `~/exploring`
 
-Study and experiment topics, not completed work. I publish experiments here once they are reproducible.
+```yaml
+# study and experiments, not completed work
+now:  structured neural network pruning
+next:
+  - ROS 2 and AI pipeline integration
+  - deployment optimization (ONNX, TensorRT, Hailo-8)
+  - LLM and VLM inference
+  - GPU computing with CUDA
+```
 
-| Now | Next |
-|---|---|
-| **Structured neural network pruning** | ROS 2 and AI pipeline integration → deployment optimization (ONNX, TensorRT, Hailo-8) → LLM and VLM inference → GPU computing with CUDA |
+Experiments are published here once they are reproducible.
 
-## Applied AI and intelligent systems
+## `~/applied-ai`
 
 | Project | What it is |
 |---|---|
@@ -145,7 +153,7 @@ Study and experiment topics, not completed work. I publish experiments here once
 | [AI-Applications](https://github.com/AbdulRehman0004/AI-Applications) | Prototypes of a LangGraph tool-calling assistant and a LlamaIndex + ChromaDB RAG app |
 | [agency-os-n8n](https://github.com/AbdulRehman0004/agency-os-n8n) | A reference design of nine n8n workflows with validation, retry and human-approval conventions |
 
-## Technical writing
+## `~/writing`
 
 - [Converting a custom YOLOv8 model for Hailo-8](https://github.com/AbdulRehman0004/Efficient-AI-Deployment/blob/main/cookbooks/hailo-yolov8-custom-conversion/tutorial.md)
 - [Build Your GPT notebooks](https://github.com/AbdulRehman0004/NLP/tree/main/Build_your_GPT)
@@ -158,5 +166,5 @@ Study and experiment topics, not completed work. I publish experiments here once
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="Architecture, compression, runtime, hardware">
+  <img src="assets/footer-light.svg" width="100%" alt="End of profile">
 </picture>
