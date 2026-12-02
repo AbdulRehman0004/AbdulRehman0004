@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI Engineer and Researcher at AidAll Inc., South Korea. Focus: efficient deep learning, computer vision and deployment. Pipeline: architecture, compression, runtime, hardware.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI Engineer and Researcher at AidAll Inc., South Korea. Focus: efficient deep learning, computer vision and deployment. Pipeline: architecture, compression, runtime, hardware.">
 
 ## `~/about`
 
@@ -26,7 +23,7 @@ Object detection · semantic segmentation · depth estimation · CNN and vision 
 
 **Model Optimization & Deployment**
 
-ONNX export · TensorRT · Hailo-8 Dataflow Compiler · post-training INT8 quantization · compact architecture design
+ONNX export · TensorRT · Hailo-8 Dataflow Compiler (`.hef`) · post-training INT8 quantization · compact architecture design
 
 </td>
 </tr>
@@ -164,7 +161,4 @@ Experiments are published here once they are reproducible.
   <a href="https://github.com/AbdulRehman0004?tab=repositories">All repositories</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" width="100%" alt="End of profile">
-</picture>
+<img src="assets/footer.svg" width="100%" alt="End of profile">
