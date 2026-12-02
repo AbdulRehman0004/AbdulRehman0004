@@ -1,6 +1,6 @@
 <img src="assets/header.svg" width="100%" alt="Terminal window introducing Abdul Rehman, AI Engineer and Researcher at AidAll Inc., South Korea. Focus: efficient deep learning, computer vision and deployment. Pipeline: architecture, compression, runtime, hardware.">
 
-## `~/about`
+## About
 
 I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
@@ -8,7 +8,7 @@ I have worked with AI since my undergraduate studies, starting with machine lear
 
 > Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
-## `~/expertise`
+## Expertise
 
 <table>
 <tr>
@@ -47,7 +47,7 @@ Transformer and GPT fundamentals · RAG · tool-calling agents · MCP servers ·
 
 `Python` `PyTorch` `C/C++` `ONNX Runtime` `TensorRT` `Hailo DFC` `ROS 2` `MATLAB` `Verilog`
 
-## `~/featured-work`
+## Featured work
 
 <table>
 <tr>
@@ -107,7 +107,7 @@ Notebooks that build each component step by step.
 </tr>
 </table>
 
-## `~/publications`
+## Publications
 
 Published work in medical imaging, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
@@ -128,7 +128,7 @@ Published work in medical imaging, signal classification and efficient network d
 
 </details>
 
-## `~/applied-ai`
+## Applied AI
 
 | Project | What it is |
 |---|---|
