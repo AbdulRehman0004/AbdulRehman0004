@@ -3,22 +3,9 @@
   <img src="assets/header-light.svg" width="100%" alt="Abdul Rehman. AI Engineer: efficient deep learning, computer vision and AI systems. Architecture, compression, runtime, hardware.">
 </picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdul-rehman-204ba41ab/"><img src="https://img.shields.io/badge/LinkedIn-0b5cad?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ"><img src="https://img.shields.io/badge/Google_Scholar-0b5cad?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
-  <a href="https://www.researchgate.net/profile/Abdul-Rehman-79/research"><img src="https://img.shields.io/badge/ResearchGate-0b5cad?style=flat-square&logo=researchgate&logoColor=white" alt="ResearchGate"></a>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg">
-  <img src="assets/highlights-light.svg" width="100%" alt="5 peer-reviewed publications. 2 first-author papers. 2.7 times smaller model after INT8 quantization. Edge deployment on Jetson and Hailo-8.">
-</picture>
-
-<br>
-
 I'm an AI Engineer at **AidAll Inc.** in South Korea. I work on computer vision models and on getting them to run on real hardware: detection, segmentation and depth estimation, conversion through ONNX to TensorRT and Hailo-8, and integration into ROS 2 perception pipelines on NVIDIA Jetson.
 
-I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, which led to five peer-reviewed publications. That path is why I care about the whole chain in the banner above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
+I came to AI from embedded design (C/C++, Verilog, FPGA, DSP) and from master's research in medical image analysis, where I published work on medical imaging and efficient network design. That path is why I care about the whole chain in the banner above: a model is only finished when it meets its accuracy, latency and memory budget on the target device.
 
 > Most of my professional work is proprietary. The repositories here are personal projects, research code and study material.
 
@@ -102,7 +89,7 @@ A conversion guide; benchmarks are not included yet.
 
 Early Alzheimer's disease diagnosis from 18F-FDG PET. A hybrid CNN-transformer network combining depthwise-separable convolutions, MobileViT-style blocks and global-local attention.
 
-Model definition for my first-author *IEEE Access* paper; results are reported in the paper. The repository also holds summaries of my other publications.
+Model definition for my *IEEE Access* paper; results are reported in the paper. The repository also holds summaries of my other publications.
 
 `PyTorch` `Medical imaging` `Hybrid CNN-ViT`
 
@@ -123,11 +110,11 @@ Study material rather than a trained model.
 
 ## Research and publications
 
-Peer-reviewed work in medical imaging, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
+Published work in medical imaging, signal classification and efficient network design. Citation data is kept current on [Google Scholar](https://scholar.google.com/citations?hl=en&user=Ey1L1DAAAAAJ).
 
 | Year | Paper | Venue |
 |---|---|---|
-| 2024 | [Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation](https://doi.org/10.1109/ACCESS.2024.3418508) (first author) | IEEE Access |
+| 2024 | [Early Diagnosis of Alzheimer's Disease Using 18F-FDG PET With Soften Latent Representation](https://doi.org/10.1109/ACCESS.2024.3418508) | IEEE Access |
 | 2022 | [Computer-aided diagnosis of COVID-19 disease from chest X-ray images integrating deep feature extraction](https://doi.org/10.1111/exsy.12919) | Expert Systems |
 
 <details>
@@ -136,7 +123,7 @@ Peer-reviewed work in medical imaging, signal classification and efficient netwo
 
 | Year | Paper | Venue |
 |---|---|---|
-| 2021 | [Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features](https://doi.org/10.1109/ICAI52203.2021.9445237) (first author) | ICAI |
+| 2021 | [Cucumber Leaf Disease Classification using Local Tri-directional Patterns and Haralick Features](https://doi.org/10.1109/ICAI52203.2021.9445237) | ICAI |
 | 2021 | [Automatic Classification of Modulation Schemes under Blind Scenario](https://doi.org/10.1109/ICAI52203.2021.9445234) | ICAI |
 | 2020 | [Classification of Coronary Artery Diseases using Electrocardiogram Signals](https://doi.org/10.1109/ICETST49965.2020.9080694) | ICETST |
 
